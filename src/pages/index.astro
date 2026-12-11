@@ -1,6 +1,8 @@
 ---
 import '../styles/global.css';
 import Image from 'astro/components/Image.astro';
+
+const button = "w-full text-lg rounded-2xl px-6 py-3 shadow-lg transition-colors duration-300 ease-in-out";
 ---
 
 <html lang="en">
@@ -25,7 +27,7 @@ import Image from 'astro/components/Image.astro';
 			<section class="grid gap-4 text-white text-center justify-center">
 				<Image src="/outside-pfp.jpg" alt="Lex Wu sits outside, looking to the top left" width="128" height="128" loading="eager" class="rounded-3xl shadow-lg mx-auto loading-eager"/>
 				<h1 class="font-medium font-display text-3xl">Lex Wu</h1>
-				<p class="font-sans font-light text-lg">A musician, journalist, photographer, and more</p>
+				<p class="font-sans font-light text-lg">Journalist, developer, musician, and multidisciplinary creative.</p>
 			</section>
 
 			<section class="mx-auto flex justify-center pt-8 gap-4">
@@ -38,7 +40,7 @@ import Image from 'astro/components/Image.astro';
 				<a href="https://bsky.app/profile/lexwu.com/"
 				class="border-2 border-white rounded-2xl p-2"
 				>
-					<img src="/icons/brand-bluesky.svg" alt="Bluesky logo" width="32" height="32" class="inline-block aspect-square"/>
+					<img src="/icons/brand-bluesky.svg" alt="Blueemerald logo" width="32" height="32" class="inline-block aspect-square"/>
 				</a>
 
 				<a href="https://www.tiktok.com/@lwu877/"
@@ -53,87 +55,110 @@ import Image from 'astro/components/Image.astro';
 					<img src="/icons/brand-github.svg" alt="GitHub logo" width="32" height="32" class="inline-block aspect-square"/>
 				</a>
 			</section>
-		
+
 			<section class="mx-auto max-w-2xl grid gap-4 pt-8 text-mist-800 px-4">
-				<div class="w-full bg-slate-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-slate-100 hover:from-slate-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://lexwu.com/photography"
-						class="flex gap-8">
+				<a href="https://lexwu.com/photography" class={`${button} bg-emerald-100 hover:bg-emerald-300`}>
 					<div class="flex-1">
 						<p class="font-display font-medium text-2xl">Photography</p>
 						<p class="font-sans font-light text-sm">I take photos sometimes</p>
 					</div>
-					</a>
-				</div>
+				</a>
 
-				<div class="w-full bg-sky-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-sky-100 hover:from-sky-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://sbstatesman.com/staff_name/lex-wu/"
-						class="flex gap-8">
+				<a href="https://starryquay.com" class={`${button} bg-sky-100 hover:bg-sky-300`}>
 					<div class="flex-1">
-						<p class="font-display font-medium text-2xl">The Statesman</p>	
-						<p class="font-sans font-light text-sm">I report on stories that impact Stony Brook University. Here's some of them.</p>
+						<p class="font-display font-medium text-2xl">starryquay</p>
+						<p class="font-sans font-light text-sm">Original lyrical works. Currently developing a multi-part EP series about life on Long Island.</p>
 					</div>
-					</a>
-				</div>
+				</a>
 
-				<div class="w-full bg-emerald-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-emerald-100 hover:from-emerald-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://lexwu.com/"
-						class="flex gap-8">
+				<a href="https://lwumusic.com" class={`${button} bg-violet-100 hover:bg-violet-300`}>
 					<div class="flex-1">
-						<p class="font-display font-medium text-2xl">Visit my website</p>	
+						<p class="font-display font-medium text-2xl">Instrumental Music</p>
+						<p class="font-sans font-light text-sm">Soundtracks, original works, and music like that</p>
+					</div>
+				</a>
+
+				<a href="https://lexwu.com/" class={`${button} bg-emerald-100 hover:bg-emerald-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">Visit my website</p>
 						<p class="font-sans font-light text-sm">Learn more about these projects... and even more stuff after that.</p>
 					</div>
-					</a>
-				</div>
+				</a>
+			</section>
 
-				<div class="w-full bg-violet-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-violet-100 hover:from-violet-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://lexwu.com/music/"
-						class="flex gap-8">
+			<p class="text-center text-white" aria-hidden="true">- - - - - - - - - - - - -</p>
+
+			<h2 class="text-2xl text-center text-white pb-4 font-display">My Projects</h2>
+
+			<section class="mx-auto max-w-2xl grid gap-4 px-4">
+				<a href="https://starryquay.com/releases/bridge-to-nowhere" class={`${button} bg-sky-100 hover:bg-sky-300`}>
 					<div class="flex-1">
-						<p class="font-display font-medium text-2xl">Music</p>	
-						<p class="font-sans font-light text-sm">Fun fact - I'm also a musician! (Pretty sure that's what most people know me for.)</p>
+						<p class="font-display font-medium text-2xl">Bridge to Nowhere</p>
+						<p class="font-sans font-light text-sm">My latest EP in a series about life down on Long Island</p>
 					</div>
-					</a>
-				</div>
+				</a>
+
+				<a href="https://heresaminute.com" class={`${button} bg-amber-100 hover:bg-amber-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">Here's a Minute</p>
+						<p class="font-sans font-light text-sm">A creative writing podcast with fun facts and writing prompts in a minute or two.</p>
+					</div>
+				</a>
+			</section>
+
+			<p class="text-center text-white" aria-hidden="true">- - - - - - - - - - - - -</p>
+
+			<h2 class="text-2xl text-center text-white pb-4 font-display">Organizations and Publications</h2>
+
+			<section class="mx-auto max-w-2xl grid gap-4 px-4">
+				<a href="https://sbstatesman.com/staff_name/lex-wu/" class={`${button} bg-sky-100 hover:bg-sky-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">The Statesman</p>
+						<p class="font-sans font-light text-sm">I report on stories that impact Stony Brook University. Here's some of them.</p>
+					</div>
+				</a>
+
+				<a href="https://curtainlorimer.com" class={`${button} bg-teal-100 hover:bg-teal-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">Curtain Lorimer</p>
+						<p class="font-sans font-light text-sm">An incubator of new, innovative, and quirky creative ideas.</p>
+					</div>
+				</a>
+			</section>
+
+			<p class="text-center text-white" aria-hidden="true">- - - - - - - - - - - - -</p>
+
+			<h2 class="text-2xl text-center text-white pb-4 font-display">Connect with me:</h2>
+
+			<section class="mx-auto max-w-2xl grid gap-4 text-mist-800 px-4">
+				<a href="https://inprogress.lexwu.com" class={`${button} bg-amber-100 hover:bg-amber-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">In Progress</p>
+						<p class="font-sans font-light text-sm">Life updates, thoughts, and more... a miniblog, you could say</p>
+					</div>
+				</a>
+
+				<a href="https://lexwu.com/contact" class={`${button} bg-emerald-100 hover:bg-emerald-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">Contact me</p>
+						<p class="font-sans font-light text-sm">Want me to help with your project? Just saying hi?</p>
+					</div>
+				</a>
+
+				<a href="https://ko-fi.com/lwu877" class={`${button} bg-emerald-100 hover:bg-emerald-300`}>
+					<div class="flex-1">
+						<p class="font-display font-medium text-2xl">Buy me a coffee</p>
+						<p class="font-sans font-light text-sm">Anything is appreciated - thanks for the support!</p>
+					</div>
+				</a>
 			</section>
 
 			<p class="text-center text-white" aria-hidden="true" >- - - - - - - - - - - - -</p>
 
-			<h2 class="text-2xl text-center text-white pb-4 font-display">Connect with me:</h2>
-
-			<section class="mx-auto max-w-2xl grid gap-4 text-slate-800 px-4">
-				<div class="w-full bg-amber-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-amber-100 hover:from-amber-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://inprogress.lexwu.com"
-						class="flex gap-8">
-					<div class="flex-1 shrink">
-						<p class="font-display font-medium text-2xl">In Progress</p>
-						<p class="font-sans font-light text-sm">Life updates, thoughts, and more</p>
-					</div>
-					</a>
-				</div>
-
-				<div class="w-full bg-emerald-50 text-lg rounded-2xl px-6 py-3 shadow-lg hover:to-emerald-100 hover:from-emerald-300 hover:bg-linear-to-l transition">
-					<a
-						href="https://lexwu.com/contact"
-						class="flex gap-8">
-					<div class="flex-1 shrink">
-						<p class="font-display font-medium text-2xl">Contact me</p>	
-						<p class="font-sans font-light text-sm">Want me to help with your project? Just saying hi?</p>
-					</div>
-					</a>
-				</div>
-			</section>	
-
-			<p class="text-center text-white" aria-hidden="true" >- - - - - - - - - - - - -</p>
-
-			<section class="mx-auto max-w-2xl text-slate-800 px-4">
-				<div class="w-full bg-sky-50 text-sm font-sans font-light rounded-2xl px-6 py-3 shadow-lg gap-8">
+			<section class="mx-auto max-w-2xl text-mist-800 px-4">
+				<div class="bg-emerald-900 text-sm font-sans font-light text-mist-50 rounded-2xl px-6 py-3 shadow-lg gap-8">
 					<div class="flex-1">
-						<p class="font-display font-medium text-xl">© 2025 Lex Wu</p>	
+						<p class="font-display font-medium text-xl">© {new Date().getFullYear()} Lex Wu</p>
 						<p>All rights reserved. Built with <a href="https://astro.build/" class="underline">Astro</a>, <a class="underline" href="https://tailwindcss.com">TailwindCSS</a>, and <a class="underline" href="https://tabler.io/icons">Tabler Icons.</a></p>
 						<p>Source code available on <a class="underline" href="https://github.com/lwu877/bio">Github.</a> <a class="underline" href="https://lexwu.com/privacy">Privacy Policy</a></p>
 					</div>
