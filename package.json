@@ -6,19 +6,22 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "generate-types": "cf workers types",
+    "deploy": "cf deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.11",
+    "@astrojs/cloudflare": "^15.0.0",
     "@fontsource-variable/geist": "^5.3.1",
     "@fontsource-variable/unbounded": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "7.5.0",
+    "astro": "^7.5.3",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@cloudflare/workers-types": "^4.20260702.1",
-    "wrangler": "^4.172.1"
+    "cf": "^1.4.0"
   },
   "packageManager": "pnpm@12.28.0"
 }
